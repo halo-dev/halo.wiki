@@ -1,1 +1,4 @@
-Halo-Java博客系统，值得一试。
+- 用户文档：<https://halo.run/docs>
+- 开发者文档：<https://halo.run/develop>
+- 主题开发文档：<https://halo.run/develop>
+- 常见问题：<https://halo.run/docs/faq.html>
