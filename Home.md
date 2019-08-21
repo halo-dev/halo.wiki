@@ -1,4 +1,5 @@
-- 用户文档：<https://halo.run/docs>
-- 开发者文档：<https://halo.run/develop>
-- 主题开发文档：<https://halo.run/develop>
-- 常见问题：<https://halo.run/docs/faq.html>
+- 主题仓库：https://halo.run/theme
+- 用户文档：https://halo.run/guide
+- 开发者文档：https://halo.run/develop/application/structure.html
+- 主题开发文档：https://halo.run/develop/theme/ready.html
+- 常见问题：https://halo.run/guide/faq.html
