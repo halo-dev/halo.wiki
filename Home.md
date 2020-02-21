@@ -1,5 +1,5 @@
-- 主题仓库：https://halo.run/theme
-- 用户文档：https://halo.run/guide
-- 开发者文档：https://halo.run/develop/application/structure.html
-- 主题开发文档：https://halo.run/develop/theme/ready.html
-- 常见问题：https://halo.run/guide/faq.html
+- 主题仓库：https://halo.run/s/themes
+- 用户文档：https://halo.run/archives/install-quick-start
+- 开发者文档：https://halo.run/archives/develop-application-structure
+- 主题开发文档：https://halo.run/archives/develop-theme-ready
+- 常见问题：https://halo.run/archives/other-faq
